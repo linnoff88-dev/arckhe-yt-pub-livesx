@@ -78,7 +78,7 @@ No es necesario aplicar faststart al MP4: `_ensure_faststart` se ejecuta en todo
 ## Estructura
 
 ```
-yt-pub-livesx/
+arckhe-yt-pub-livesx/
 ├── config/                    # Configuración aislada del proyecto
 │   ├── .env                   # Variables de entorno (no va al git)
 │   ├── client_secret.json     # Credenciales OAuth (no va al git)
@@ -127,7 +127,7 @@ El sistema se compone de **1 master-dashboard** + **N instancias** (1 por canal)
 
 ```
 ~/projetos/
-├── yt-pub-livesx/              ← PLANTILLA (este repo, sin credenciales)
+├── arckhe-yt-pub-livesx/              ← PLANTILLA (este repo, sin credenciales)
 │   ├── master-dashboard/       ← agrega todas las instancias
 │   ├── scripts/setup-system    ← Parte 1: inicia el master
 │   └── scripts/setup-canal     ← Parte 2: crea una nueva instancia
@@ -138,7 +138,7 @@ El sistema se compone de **1 master-dashboard** + **N instancias** (1 por canal)
 │   ├── data/lives.db           ← SQLite aislado
 │   └── lives/                  ← videos descargados
 │
-├── yt-pub-livesx/              ← Canal 2 (igual)
+├── arckhe-yt-pub-livesx/              ← Canal 2 (igual)
 └── yt-pub-lives7/              ← Canal N
 ```
 

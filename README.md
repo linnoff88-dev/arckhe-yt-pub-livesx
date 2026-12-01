@@ -1,8 +1,8 @@
 ﻿# yt-pub-livesx
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -84,7 +84,7 @@ Nao e preciso aplicar faststart no MP4: o `_ensure_faststart` roda em todo video
 ## Estrutura
 
 ```
-yt-pub-livesx/
+arckhe-yt-pub-livesx/
 â”œâ”€â”€ config/                    # Configuracao isolada do projeto
 â”‚   â”œâ”€â”€ .env                   # Variaveis de ambiente (nao vai pro git)
 â”‚   â”œâ”€â”€ client_secret.json     # Credenciais OAuth (nao vai pro git)
@@ -133,7 +133,7 @@ O sistema e composto por **1 master-dashboard** + **N instancias** (1 por canal)
 
 ```
 ~/projetos/
-â”œâ”€â”€ yt-pub-livesx/              â† TEMPLATE (este repo, sem credenciais)
+â”œâ”€â”€ arckhe-yt-pub-livesx/              â† TEMPLATE (este repo, sem credenciais)
 â”‚   â”œâ”€â”€ master-dashboard/       â† agrega todas as instancias
 â”‚   â”œâ”€â”€ scripts/setup-system    â† Parte 1: sobe master
 â”‚   â””â”€â”€ scripts/setup-canal     â† Parte 2: cria instancia nova
@@ -144,7 +144,7 @@ O sistema e composto por **1 master-dashboard** + **N instancias** (1 por canal)
 â”‚   â”œâ”€â”€ data/lives.db           â† SQLite isolado
 â”‚   â””â”€â”€ lives/                  â† videos baixados
 â”‚
-â”œâ”€â”€ yt-pub-livesx/              â† Canal 2 (idem)
+â”œâ”€â”€ arckhe-yt-pub-livesx/              â† Canal 2 (idem)
 â””â”€â”€ yt-pub-lives7/              â† Canal N
 ```
 
@@ -577,6 +577,6 @@ Uso interno â€” ARCKHÉ TDS (@linnoff88-devx)
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
