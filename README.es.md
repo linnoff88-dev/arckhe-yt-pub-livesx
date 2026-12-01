@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-![YouTube Live Clips — Fabrica de Videos](assets/banner.jpg)
+![YouTube Live Clips — Fabrica de Videos](capa/capa.png)
 
 Pipeline automatizado para recortar transmisiones en vivo de YouTube en clips por tema y publicarlos en otro canal.
 
@@ -347,7 +347,7 @@ Sin esto, todos los servicios `--user` se detienen cuando te desconectas de SSH.
 
 ```bash
 mkdir -p ~/projetos && cd ~/projetos
-git clone https://github.com/linnoff88-dev/yt-pub-livesx.git
+git clone https://github.com/linnoff88-dev/arckhe-yt-pub-livesx.git
 cd yt-pub-livesx
 ./setup.sh
 ```

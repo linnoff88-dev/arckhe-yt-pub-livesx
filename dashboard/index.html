@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lives & Clips Dashboard</title>
@@ -14,7 +15,7 @@
     --accent: #6366f1;
     --accent-hover: #818cf8;
     --green: #22c55e;
-    --yellow: #eab308;
+    --yellow: #6c67bd;
     --red: #ef4444;
     --blue: #3b82f6;
   }
@@ -1829,7 +1830,7 @@
         <h3>Acoes</h3>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
           <button onclick="tiktokScanAll(this, 'full')" style="background:#a78bfa" title="Scan completo em todos os canais ativos (ate 5000 videos cada)">Scan completo</button>
-          <button onclick="tiktokScanAll(this, 'latest')" style="background:#38bdf8" title="Scan incremental: pega os videos mais novos que a ultima upload_date conhecida">Pegar novos</button>
+          <button onclick="tiktokScanAll(this, 'latest')" style="background:#697B93" title="Scan incremental: pega os videos mais novos que a ultima upload_date conhecida">Pegar novos</button>
           <button onclick="tiktokDownloadNow(this)" style="background:#22c55e" title="Dispara download da fila ja populada, sem fazer scan">Download da fila</button>
           <label style="font-size:0.82em;color:var(--muted);margin-left:6px"><input type="checkbox" id="tiktokIncludeInactive"> incluir inativos</label>
           <span id="tiktokScanMsg" style="color:var(--muted);font-size:0.82em"></span>
@@ -2145,7 +2146,7 @@ async function loadTiktokChannels() {
     }
     tbody.innerHTML = channels.map(c => {
       const st = c.stats || {pendente:0, baixado:0, pulado:0, erro:0};
-      const fila = `<span title="Pendentes" style="color:#f59e0b">${st.pendente}</span>/<span title="Baixados" style="color:#22c55e">${st.baixado}</span>/<span title="Pulados" style="color:var(--muted)">${st.pulado}</span>/<span title="Erros" style="color:#ef4444">${st.erro}</span>`;
+      const fila = `<span title="Pendentes" style="color:#6C67BD">${st.pendente}</span>/<span title="Baixados" style="color:#22c55e">${st.baixado}</span>/<span title="Pulados" style="color:var(--muted)">${st.pulado}</span>/<span title="Erros" style="color:#ef4444">${st.erro}</span>`;
       return `<tr style="border-bottom:1px solid var(--border)">
       <td style="padding:6px">${c.handle}</td>
       <td style="padding:6px">${c.nome || '-'}</td>
@@ -2159,7 +2160,7 @@ async function loadTiktokChannels() {
       <td style="padding:6px;font-family:monospace">${fila}</td>
       <td style="padding:6px;white-space:nowrap">
         <button class="small" onclick="tiktokScanChannel(${c.id}, this, 'full')" style="padding:3px 8px;font-size:0.75em;background:#a78bfa" title="Scan completo: lista ate 5000 videos do canal e popula fila">Scan</button>
-        <button class="small" onclick="tiktokScanChannel(${c.id}, this, 'latest')" style="padding:3px 8px;font-size:0.75em;background:#38bdf8;margin-left:2px" title="Pegar novos: scan leve dos 50 mais recentes">Novos</button>
+        <button class="small" onclick="tiktokScanChannel(${c.id}, this, 'latest')" style="padding:3px 8px;font-size:0.75em;background:#697B93;margin-left:2px" title="Pegar novos: scan leve dos 50 mais recentes">Novos</button>
         <span style="cursor:pointer;color:#ef4444;margin-left:8px" onclick="tiktokDelete(${c.id})" title="Remover canal">&#128465;</span>
       </td>
     </tr>`;
@@ -3205,7 +3206,7 @@ function filterLives() {
       <td>${cortesBadge}${reprocessBtn}${enrichBtn}</td>
       <td>${l.data_corte || l.data_publicacao || '-'}</td>
       <td style="cursor:pointer" onclick="goToClips('${l.video_id}')">${l.qtd_clips || '0'}</td>
-      <td style="cursor:pointer" onclick="goToClips('${l.video_id}')"><span style="color:${parseInt(l.clips_publicados||0) > 0 ? (parseInt(l.clips_publicados||0) >= parseInt(l.qtd_clips||0) ? '#10b981' : '#f59e0b') : 'var(--muted)'}">${l.clips_publicados || '0'}</span></td>
+      <td style="cursor:pointer" onclick="goToClips('${l.video_id}')"><span style="color:${parseInt(l.clips_publicados||0) > 0 ? (parseInt(l.clips_publicados||0) >= parseInt(l.qtd_clips||0) ? '#10b981' : '#6C67BD') : 'var(--muted)'}">${l.clips_publicados || '0'}</span></td>
       <td><span style="cursor:pointer;color:#ef4444;font-size:1.1em" onclick="deleteLiveFiles('${l.video_id}')" title="Deletar arquivos do disco">&#128465;</span></td>
     </tr>`;
   }).join('');
