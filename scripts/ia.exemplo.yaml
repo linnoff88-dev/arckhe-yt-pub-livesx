@@ -16,7 +16,7 @@ api:
   autorizacao: ''
   etapas_autorizadas: []
   arquivo_chaves: /home/nmaldaner/projetos/wifi/.env
-  chave_nome: ARCKHÉpro-api-key
+  chave_nome: ARCKHÉ AI-api-key
   openai:
     autorizada: false
     autorizacao: ''
