@@ -7,7 +7,7 @@
 Pipeline automatizado para cortar lives do YouTube em clips por topico e publicar em outro canal.
 
 **Canal de origem** (lives): [ARCKHÉ AI](https://www.youtube.com/@linnoff88-devx) (`UC2QbQDyPKuHk93dwo5iq3Sw`)
-**Canal de destino** (clips): [ARCKHÉ AI TIA](https://www.youtube.com/@InemaTIA) (`UCavuQHkxBSAZbzRoOm6Gq4g`)
+**Canal de destino** (clips): [ARCKHÉ AI TIA](https://www.youtube.com/@ARCKHéTIA) (`UCavuQHkxBSAZbzRoOm6Gq4g`)
 
 ## Fluxo
 
@@ -244,7 +244,7 @@ Antes de rodar, tenha em maos:
 | `API_KEY` | GCP → API Key (YouTube Data API v3) | — |
 | `GCP_PROJECT` | id do projeto GCP | — |
 | `PIRAMYD_API_KEY` | painel Piramyd | — |
-| Senha do dashboard | livre | `Inema2026$$$` |
+| Senha do dashboard | livre | `ARCKHé2026$$$` |
 | Adicionar ao `sync-instances`? | s/N | N |
 
 > **ENTER em qualquer pergunta com `[default]` aceita o default mostrado.**
@@ -447,7 +447,7 @@ Acesse `http://localhost:8091` — ao abrir o browser pela primeira vez sera ped
 
 Todos os dashboards (master `:8090` e cada canal `:809N`) exigem senha para acesso.
 
-- **Senha default:** `Inema2026$$$`
+- **Senha default:** `ARCKHé2026$$$`
 - **Configurada em:** `config/.env` → variavel `DASHBOARD_PASSWORD`
 - **Cookie de sessao** (`ds`) dura 30 dias; expira se o service reiniciar
 
@@ -456,14 +456,14 @@ Todos os dashboards (master `:8090` e cada canal `:809N`) exigem senha para aces
 curl -X POST http://localhost:8091/api/config/password \
   -b "ds=SEU_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"current":"Inema2026$$$","new":"NovaSenha"}'
+  -d '{"current":"ARCKHé2026$$$","new":"NovaSenha"}'
 ```
 
 O token `ds` aparece nos cookies do browser apos o login. A troca invalida todas as sessoes ativas (force re-login).
 
 **Instancias existentes** (criadas antes desta versao): adicionar manualmente ao `config/.env`:
 ```
-DASHBOARD_PASSWORD=Inema2026$$$
+DASHBOARD_PASSWORD=ARCKHé2026$$$
 ```
 E reiniciar o service: `systemctl --user restart yt-dashboard<N>`.
 
