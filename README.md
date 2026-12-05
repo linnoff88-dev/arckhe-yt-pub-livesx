@@ -51,7 +51,7 @@ imports/stay-kling/
       "filename":    "stay-kling.mp4",
       "title":       "Stay",
       "description": "Paragrafo 1...\n\nParagrafo 2...",
-      "tags":        ["carckhetic", "power ballad"],
+      "tags":        ["cinematic", "power ballad"],
       "thumbnail":   "capa-yt.jpg"
     }
   ]
